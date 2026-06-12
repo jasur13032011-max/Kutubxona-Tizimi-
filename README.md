@@ -52,3 +52,8 @@ kitobQoshish("Sariq devni minib", "Xudoyberdi To'xtaboyev"); // Yangi kitob qo's
 kitobOlish("O'tkan kunlar"); // Kitobni ijaraga olish
 
 kitoblarniKo'rsat(); // O'zgargan holatni qayta tekshirish
+// Kod namunasi: 1 dan 5 gacha sanash
+for (let i = 1; i <= 5; i++) {
+    console.log("Bu " + i + "-chi aylanish");
+}
+
